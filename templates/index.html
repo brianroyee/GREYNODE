@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}GreyNode | Terminal{% endblock %}
+{% block content %}
+<section class="section animate-up" style="min-height: 80vh; display: flex; flex-direction: column; justify-content: center;">
+    <div class="h1-glitch">Security <span class="cyber-text">&</span> Freedom</div>
+    <p class="subtitle animate-up delay-1">
+        We are GreyNode, a non-profit organization dedicated to fighting cybercrimes, defending decentralized internet security, and permanently preserving the uncorrupted history of global conflicts.
+    </p>
+    <div class="animate-up delay-2" style="margin-top: 2rem;">
+        <a href="/mission" class="btn">View Protocol</a>
+        <a href="/donate" class="btn btn-secondary" style="margin-left: 1rem;">Support Us</a>
+    </div>
+</section>
+
+<section class="section animate-up delay-3">
+    <h2 class="section-title section-header">Core Directives</h2>
+    
+    <div class="grid-3">
+        <div class="cyber-card">
+            <div class="card-icon">{ 01 }</div>
+            <h3 class="card-title">Fighting Cybercrimes</h3>
+            <p class="card-text">We actively monitor, analyze, and neutralize cyber threats and malicious actors to protect vulnerable digital infrastructure.</p>
+        </div>
+        <div class="cyber-card">
+            <div class="card-icon">{ 02 }</div>
+            <h3 class="card-title">Preserving War History</h3>
+            <p class="card-text">We secure and cryptographically preserve the records of global conflicts on decentralized ledgers, immune to state censorship or historical revisionism.</p>
+        </div>
+        <div class="cyber-card">
+            <div class="card-icon">{ 03 }</div>
+            <h3 class="card-title">Non-Profit Mission</h3>
+            <p class="card-text">As a dedicated non-profit, our allegiance is solely to public security and truth, free from corporate influence or governmental oversight.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

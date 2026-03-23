@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}GreyNode | Support The Mission{% endblock %}
+{% block content %}
+<section class="section animate-up"
+    style="min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+    <h1 class="h1-glitch" style="margin-bottom: 2rem;">Fund The Resistance</h1>
+
+    <div
+        style="background: var(--surface-color); border: 1px solid var(--surface-border); padding: 4rem; max-width: 650px; width: 100%; border-top: 3px solid var(--accent-neon); position: relative;">
+        <!-- decorative corners -->
+        <div
+            style="position: absolute; top: 0; left: 0; width: 10px; height: 10px; border-left: 2px solid var(--accent-neon); border-top: 2px solid var(--accent-neon);">
+        </div>
+        <div
+            style="position: absolute; top: 0; right: 0; width: 10px; height: 10px; border-right: 2px solid var(--accent-neon); border-top: 2px solid var(--accent-neon);">
+        </div>
+        <div
+            style="position: absolute; bottom: 0; left: 0; width: 10px; height: 10px; border-left: 2px solid var(--accent-neon); border-bottom: 2px solid var(--accent-neon);">
+        </div>
+        <div
+            style="position: absolute; bottom: 0; right: 0; width: 10px; height: 10px; border-right: 2px solid var(--accent-neon); border-bottom: 2px solid var(--accent-neon);">
+        </div>
+
+        <p style="color: var(--text-secondary); margin-bottom: 2rem; font-family: var(--font-main); font-size: 1.1rem;">
+            As an independent non-profit, GreyNode relies solely on anonymous grants and public donations to fund our
+            decentralized infrastructure and continue fighting cybercrimes globally. Your contribution ensures the truth
+            remains uncorrupted.
+        </p>
+
+        <div
+            style="text-align: left; margin-bottom: 1.5rem; background: rgba(0, 0, 0, 0.2); padding: 1.5rem; border-left: 2px solid var(--accent-purple);">
+            <div style="color: var(--text-primary); font-family: var(--font-mono); margin-bottom: 0.5rem;">[ Bitcoin
+                (BTC) ]</div>
+            <div
+                style="color: var(--accent-neon); font-family: var(--font-mono); font-size: 0.9rem; word-break: break-all; user-select: all;">
+                bc1q6xwz00zk6se4nhzcd7jwtqxqw8c2fwkq3722rh</div>
+        </div>
+
+        <div
+            style="text-align: left; background: rgba(0, 0, 0, 0.2); padding: 1.5rem; border-left: 2px solid var(--text-muted);">
+            <div style="color: var(--text-primary); font-family: var(--font-mono); margin-bottom: 0.5rem;">[ Tron (TRX)
+                ]</div>
+            <div
+                style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.85rem; word-break: break-all; user-select: all;">
+                TCVwr6N5ptDMfaHidENxA43m4sRKjixsvh</div>
+        </div>
+    </div>
+</section>
+{% endblock %}

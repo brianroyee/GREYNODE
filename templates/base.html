@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}GreyNode | Security & Freedom{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="description" content="GreyNode: Preserving war history and fighting for internet security and freedom.">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="grid-overlay"></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="/"><span class="brand-grey">Grey</span><span class="brand-node">Node</span></a>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="{% if request.path == '/' %}active{% endif %}">Terminal</a>
+            <a href="/mission" class="{% if request.path == '/mission' %}active{% endif %}">Protocol</a>
+            <a href="/education" class="{% if request.path == '/education' %}active{% endif %}">Education</a>
+            <a href="/donate" class="{% if request.path == '/donate' %}active{% endif %}">Donate</a>
+        </div>
+    </nav>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="brand-grey">Grey</span><span class="brand-node">Node</span>
+            </div>
+            <p class="motto">// Securing freedom. Preserving truth.</p>
+            <p class="pgp">PGP: 0x9F8B2C4D1... // STATUS: ENCRYPTED</p>
+        </div>
+    </footer>
+</body>
+</html>

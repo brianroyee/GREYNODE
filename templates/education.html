@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}GreyNode | Education & Awareness{% endblock %}
+{% block content %}
+<section class="section animate-up">
+    <h1 class="h1-glitch" style="margin-bottom: 2rem;">Education <span class="cyber-text">&</span> Awareness</h1>
+    <p class="subtitle">
+        Knowledge is the ultimate defense. Join our open training sessions focused on internet security, OPSEC basics, and recognizing sophisticated cyber threats.
+    </p>
+
+    <div style="margin-top: 4rem;">
+        <h2 style="color: var(--accent-neon); margin-bottom: 2rem; font-family: var(--font-mono); font-size: 1.5rem; text-transform: uppercase;">Upcoming Sessions</h2>
+
+        {% for session in sessions %}
+        {% set border_color = 'var(--text-muted)' %}
+        {% set bg_color = 'rgba(255, 255, 255, 0.05)' %}
+        {% set text_color = 'var(--text-muted)' %}
+        {% set border_glow = 'var(--surface-border)' %}
+
+        {% if session.color == 'purple' %}
+            {% set border_color = 'var(--accent-purple)' %}
+            {% set bg_color = 'rgba(157, 78, 221, 0.1)' %}
+            {% set text_color = 'var(--accent-purple)' %}
+            {% set border_glow = 'var(--accent-purple)' %}
+        {% elif session.color == 'neon' %}
+            {% set border_color = 'var(--accent-neon)' %}
+            {% set bg_color = 'rgba(0, 255, 204, 0.05)' %}
+            {% set text_color = 'var(--accent-neon)' %}
+            {% set border_glow = 'var(--accent-neon)' %}
+        {% endif %}
+
+        <div style="background: var(--surface-color); border: 1px solid var(--surface-border); padding: 2rem; margin-bottom: 2rem; position: relative; display: flex; flex-direction: column; gap: 1rem; border-left: 3px solid {{ border_color }};">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h3 style="font-size: 1.5rem; color: var(--text-primary); margin-bottom: 0.5rem; font-family: var(--font-mono);">{{ session.title }}</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; font-family: var(--font-mono);">DATE: {{ session.date }} | FORMAT: {{ session.format }}</p>
+                </div>
+                <div style="background: {{ bg_color }}; border: 1px solid {{ border_glow }}; color: {{ text_color }}; padding: 0.3rem 0.8rem; font-family: var(--font-mono); font-size: 0.8rem; border-radius: 2px;">
+                    {{ session.status }}
+                </div>
+            </div>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+                {{ session.description }}
+            </p>
+        </div>
+        {% else %}
+        <p style="color: var(--text-muted); font-family: var(--font-mono);">[ ALL COMMS SECURED - NO PUBLIC SESSIONS BROADCASTING ]</p>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
